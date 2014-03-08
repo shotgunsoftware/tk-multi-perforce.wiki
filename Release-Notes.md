@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.8
+Updated to require the latest version of the framework
+
 # v0.0.7
 Updated to use the latest version of the framework and core
 
@@ -20,6 +23,8 @@ Updated to require latest version of Perforce framework
 
 # v0.0.2
 Initial working version of the app
+
+
 
 
 
